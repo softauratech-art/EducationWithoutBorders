@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlobalEd Access | SDG 4 Advocacy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#f8fafc',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .hero-gradient {
+            background: radial-gradient(circle at top right, rgba(59, 130, 246, 0.1), transparent);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+    <nav class="sticky top-0 z-50 w-full border-b bg-white/80 backdrop-blur-md">
+        <div class="container mx-auto px-4 h-16 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2 font-serif text-2xl font-bold text-primary">
+                <span>GlobalEd Access</span>
+            </a>
+            <div class="hidden md:flex space-x-8 items-center text-sm font-medium">
+                <a href="#home" class="hover:text-primary">Home</a>
+                <a href="#about" class="hover:text-primary">About SDG 4</a>
+                <a href="#problem" class="hover:text-primary">The Gap</a>
+                <a href="#solutions" class="hover:text-primary">Solutions</a>
+                <a href="#blog" class="hover:text-primary">Blog</a>
+                <button class="bg-primary text-white px-6 py-2 rounded-full hover:bg-blue-600 transition-colors">Take Action</button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="hero-gradient py-20 lg:py-32">
+            <div class="container mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <span class="bg-blue-100 text-primary px-3 py-1 rounded-full text-sm font-bold uppercase">SDG 4: Quality Education</span>
+                    <h1 class="text-5xl lg:text-7xl font-bold leading-tight">Education Without <span class="text-primary">Borders</span></h1>
+                    <p class="text-xl text-slate-600">Bridging the gap between local limitations and global learning opportunities. Every student deserves access to quality education.</p>
+                    
+                    <div class="bg-white p-6 rounded-xl border italic text-slate-500 shadow-sm">
+                        "I carry a dream in my heart — to study at a top university... will this dream finally come true?"
+                    </div>
+                    
+                    <div class="flex gap-4">
+                        <button class="bg-primary text-white px-8 py-3 rounded-lg font-bold">Explore the Gap</button>
+                        <button class="border border-slate-300 px-8 py-3 rounded-lg font-bold">Learn More</button>
+                    </div>
+                </div>
+                <div class="rounded-2xl overflow-hidden shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=800" alt="Students learning" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-24 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="max-w-3xl mb-16">
+                    <h2 class="text-4xl font-bold mb-6">Understanding SDG 4</h2>
+                    <p class="text-lg text-slate-600">UN Sustainable Development Goal 4 aims to ensure inclusive and equitable quality education and promote lifelong learning opportunities for all.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="p-8 rounded-xl bg-slate-50">
+                        <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-6 text-primary">1</div>
+                        <h3 class="text-xl font-bold mb-4">Universal Access</h3>
+                        <p class="text-slate-600">Ensuring all girls and boys complete free, equitable and quality primary and secondary education.</p>
+                    </div>
+                    <div class="p-8 rounded-xl bg-slate-50">
+                        <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-6 text-primary">2</div>
+                        <h3 class="text-xl font-bold mb-4">Higher Education</h3>
+                        <p class="text-slate-600">Equal access for all women and men to affordable and quality technical, vocational and tertiary education.</p>
+                    </div>
+                    <div class="p-8 rounded-xl bg-slate-50">
+                        <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-6 text-primary">3</div>
+                        <h3 class="text-xl font-bold mb-4">Global Mobility</h3>
+                        <p class="text-slate-600">Substantially expanding the number of scholarships available to developing countries for higher education.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Problem Section -->
+        <section id="problem" class="py-24 bg-slate-900 text-white">
+            <div class="container mx-auto px-4 grid lg:grid-cols-2 gap-16 items-center">
+                <div class="space-y-6">
+                    <h2 class="text-4xl font-bold leading-tight">Why Global Education Access Is Still Unequal</h2>
+                    <p class="text-lg text-slate-400">Brilliant students worldwide are held back by systemic barriers and an information gap that creates inequality in global opportunity.</p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3">
+                            <span class="w-2 h-2 bg-red-500 rounded-full"></span>
+                            <span>Financial constraints and hidden costs</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="w-2 h-2 bg-red-500 rounded-full"></span>
+                            <span>Lack of reliable scholarship information</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="w-2 h-2 bg-red-500 rounded-full"></span>
+                            <span>Exploitative or unregulated intermediaries</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-slate-800 p-8 rounded-2xl border border-slate-700">
+                    <div class="text-center mb-8">
+                        <p class="text-sm font-bold text-primary uppercase">The Gap in Numbers</p>
+                    </div>
+                    <div class="space-y-6">
+                        <div class="h-2 w-full bg-slate-700 rounded">
+                            <div class="h-2 w-1/4 bg-primary rounded"></div>
+                        </div>
+                        <p class="text-sm text-slate-400">Only 25% of students in low-income regions have access to digital learning tools compared to 90% in high-income regions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solutions Section -->
+        <section id="solutions" class="py-24 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <h2 class="text-4xl font-bold mb-4">Our Digital Solutions</h2>
+                    <p class="text-slate-600">Transforming access through responsible digital guidance and ethical consultancy standards.</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&q=80&w=800" alt="Solution" class="rounded-2xl shadow-xl">
+                    <div class="space-y-8">
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center text-green-600 shrink-0">✓</div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Transparent Guidance</h3>
+                                <p class="text-slate-600">Clear step-by-step application support without hidden agendas or fees.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center text-green-600 shrink-0">✓</div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Scholarship Campaigns</h3>
+                                <p class="text-slate-600">Digital awareness platforms connecting students to life-changing funding.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center text-green-600 shrink-0">✓</div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Virtual Fairs</h3>
+                                <p class="text-slate-600">Reducing costs by bringing global universities directly to the student's screen.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog" class="py-24 bg-slate-50">
+            <div class="container mx-auto px-4">
+                <h2 class="text-4xl font-bold mb-12 text-center">Latest Insights</h2>
+                <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    <div class="bg-white rounded-xl overflow-hidden border border-slate-200 hover:shadow-lg transition-shadow">
+                        <div class="h-48 bg-blue-100"></div>
+                        <div class="p-8">
+                            <p class="text-primary text-sm font-bold mb-2">Digital Advocacy</p>
+                            <h3 class="text-2xl font-bold mb-4">Digital Education Consultancy supporting SDG 4</h3>
+                            <p class="text-slate-600 mb-6">Exploring the role of intermediaries and the transformation of global education access...</p>
+                            <a href="#" class="text-primary font-bold hover:underline">Read Article →</a>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-xl overflow-hidden border border-slate-200 hover:shadow-lg transition-shadow">
+                        <div class="h-48 bg-slate-200"></div>
+                        <div class="p-8">
+                            <p class="text-primary text-sm font-bold mb-2">Inequality</p>
+                            <h3 class="text-2xl font-bold mb-4">Education Should Not Be a Privilege</h3>
+                            <p class="text-slate-600 mb-6">Why scholarship awareness is key to breaking the cycle of education inequality...</p>
+                            <a href="#" class="text-primary font-bold hover:underline">Read Article →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-900 text-slate-400 py-16 border-t border-slate-800">
+        <div class="container mx-auto px-4 grid md:grid-cols-3 gap-12">
+            <div class="space-y-4">
+                <h3 class="text-white font-serif text-2xl font-bold">GlobalEd Access</h3>
+                <p class="text-sm">Bridging the gap between local limitations and global learning opportunities. Advocating for SDG 4.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Quick Links</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#home" class="hover:text-white">Home</a></li>
+                    <li><a href="#about" class="hover:text-white">About</a></li>
+                    <li><a href="#problem" class="hover:text-white">The Gap</a></li>
+                    <li><a href="#solutions" class="hover:text-white">Solutions</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Join the Movement</h4>
+                <p class="text-sm mb-4">Stay updated with our latest insights on global education access.</p>
+                <div class="flex gap-2">
+                    <input type="email" placeholder="Your email" class="bg-slate-800 border border-slate-700 px-4 py-2 rounded flex-1 text-sm focus:outline-none focus:border-primary">
+                    <button class="bg-primary text-white px-4 py-2 rounded text-sm font-bold">Join</button>
+                </div>
+            </div>
+        </div>
+        <div class="container mx-auto px-4 mt-12 pt-8 border-t border-slate-800 text-xs text-center">
+            <p>&copy; 2026 Global Education Access. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
